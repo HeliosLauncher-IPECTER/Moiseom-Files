@@ -1,0 +1,248 @@
+{
+  "version": "1.0.0",
+  "rss": "<LINK TO RSS FEED>",
+  "discord": {
+    "clientId": "<FILL IN OR REMOVE DISCORD OBJECT>",
+    "smallImageText": "<FILL IN OR REMOVE DISCORD OBJECT>",
+    "smallImageKey": "<FILL IN OR REMOVE DISCORD OBJECT>"
+  },
+  "servers": [
+    {
+      "id": "moiseom-1.21.4",
+      "name": "모이섬 (Minecraft 1.21.4)",
+      "description": "moiseom Running Minecraft 1.21.4 (Fabric v0.17.2)",
+      "icon": null,
+      "version": "1.0.0",
+      "address": "localhost:25565",
+      "minecraftVersion": "1.21.4",
+      "discord": {
+        "shortId": "<FILL IN OR REMOVE DISCORD OBJECT>",
+        "largeImageText": "<FILL IN OR REMOVE DISCORD OBJECT>",
+        "largeImageKey": "<FILL IN OR REMOVE DISCORD OBJECT>"
+      },
+      "mainServer": true,
+      "autoconnect": true,
+      "modules": [
+        {
+          "id": "net.fabricmc:fabric-loader:0.17.2",
+          "name": "Fabric (fabric-loader)",
+          "type": "Fabric",
+          "artifact": {
+            "size": 1915305,
+            "MD5": "72dd698d701202d46303fc913cfcbf23",
+            "url": "https://github.com/HeliosLauncher-IPECTER/Moiseom-Files/raw/refs/heads/main/repo/lib/net/fabricmc/fabric-loader/0.17.2/fabric-loader-0.17.2.jar"
+          },
+          "subModules": [
+            {
+              "id": "1.21.4-fabric-0.17.2",
+              "name": "Fabric (version.json)",
+              "type": "VersionManifest",
+              "artifact": {
+                "size": 2847,
+                "MD5": "a412afe8907e4ddf37f58e2753d0e4b2",
+                "url": "https://github.com/HeliosLauncher-IPECTER/Moiseom-Files/raw/refs/heads/main/repo/versions/1.21.4-fabric-0.17.2/1.21.4-fabric-0.17.2.json"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm:9.8",
+              "name": "Fabric (asm)",
+              "type": "Library",
+              "artifact": {
+                "size": 126113,
+                "MD5": "f5adf3bfc54fb3d2cd8e3a1f275084bc",
+                "url": "https://github.com/HeliosLauncher-IPECTER/Moiseom-Files/raw/refs/heads/main/repo/lib/org/ow2/asm/asm/9.8/asm-9.8.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-analysis:9.8",
+              "name": "Fabric (asm-analysis)",
+              "type": "Library",
+              "artifact": {
+                "size": 35151,
+                "MD5": "3d63508405f5610fc2ea673ff5471553",
+                "url": "https://github.com/HeliosLauncher-IPECTER/Moiseom-Files/raw/refs/heads/main/repo/lib/org/ow2/asm/asm-analysis/9.8/asm-analysis-9.8.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-commons:9.8",
+              "name": "Fabric (asm-commons)",
+              "type": "Library",
+              "artifact": {
+                "size": 73498,
+                "MD5": "c8c3d9ccf240144e74d94ff658b024c9",
+                "url": "https://github.com/HeliosLauncher-IPECTER/Moiseom-Files/raw/refs/heads/main/repo/lib/org/ow2/asm/asm-commons/9.8/asm-commons-9.8.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-tree:9.8",
+              "name": "Fabric (asm-tree)",
+              "type": "Library",
+              "artifact": {
+                "size": 51934,
+                "MD5": "4ab1aaec43c77a2d9b56e6d6d496f705",
+                "url": "https://github.com/HeliosLauncher-IPECTER/Moiseom-Files/raw/refs/heads/main/repo/lib/org/ow2/asm/asm-tree/9.8/asm-tree-9.8.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-util:9.8",
+              "name": "Fabric (asm-util)",
+              "type": "Library",
+              "artifact": {
+                "size": 94559,
+                "MD5": "62498ef324bdab15f407d703f7d78d19",
+                "url": "https://github.com/HeliosLauncher-IPECTER/Moiseom-Files/raw/refs/heads/main/repo/lib/org/ow2/asm/asm-util/9.8/asm-util-9.8.jar"
+              }
+            },
+            {
+              "id": "net.fabricmc:sponge-mixin:0.16.3+mixin.0.8.7",
+              "name": "Fabric (sponge-mixin)",
+              "type": "Library",
+              "artifact": {
+                "size": 1504156,
+                "MD5": "aa4a43d5b0e9abf4fcb57520ffeb0019",
+                "url": "https://github.com/HeliosLauncher-IPECTER/Moiseom-Files/raw/refs/heads/main/repo/lib/net/fabricmc/sponge-mixin/0.16.3+mixin.0.8.7/sponge-mixin-0.16.3+mixin.0.8.7.jar"
+              }
+            },
+            {
+              "id": "net.fabricmc:intermediary:1.21.4",
+              "name": "Fabric (intermediary)",
+              "type": "Library",
+              "artifact": {
+                "size": 701826,
+                "MD5": "d0f4187a62328d4a95f3428434efbd48",
+                "url": "https://github.com/HeliosLauncher-IPECTER/Moiseom-Files/raw/refs/heads/main/repo/lib/net/fabricmc/intermediary/1.21.4/intermediary-1.21.4.jar"
+              }
+            }
+          ]
+        },
+        {
+          "id": "generated.fabricmod:fabric-api:0.119.3+1.21.4@jar",
+          "name": "Fabric API",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2148367,
+            "url": "https://github.com/HeliosLauncher-IPECTER/Moiseom-Files/raw/refs/heads/main/servers/moiseom-1.21.4/fabricmods/required/fabric-api-0.119.3+1.21.4.jar",
+            "MD5": "179994db46a00373614c47fb669d1dd3"
+          }
+        },
+        {
+          "id": "kr.cosine.simplef3:hqsimplef3:1.0.0@jar",
+          "name": "HQSimpleF3",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 71283,
+            "url": "https://github.com/HeliosLauncher-IPECTER/Moiseom-Files/raw/refs/heads/main/servers/moiseom-1.21.4/fabricmods/required/HQSimpleF3-fabric-1.0.0.jar",
+            "MD5": "198798a603b20a7de83f4286d66d3734"
+          }
+        },
+        {
+          "id": "generated.fabricmod:iris:1.8.8+mc1.21.4@jar",
+          "name": "Iris",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2682702,
+            "url": "https://github.com/HeliosLauncher-IPECTER/Moiseom-Files/raw/refs/heads/main/servers/moiseom-1.21.4/fabricmods/required/iris-fabric-1.8.8+mc1.21.4.jar",
+            "MD5": "59d373e4874efbcb8fb426bdefa588d9"
+          }
+        },
+        {
+          "id": "com.hyfata.najoan:koreanpatch:1.8.5+mc1.21.3@jar",
+          "name": "Korean Patch",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 578977,
+            "url": "https://github.com/HeliosLauncher-IPECTER/Moiseom-Files/raw/refs/heads/main/servers/moiseom-1.21.4/fabricmods/required/koreanpatch-fabric-1.8.5+mc1.21.3.jar",
+            "MD5": "fcf0f59c7f45c751af04527080bc4e28"
+          }
+        },
+        {
+          "id": "net.caffeinemc.mods:sodium:0.6.13+mc1.21.4@jar",
+          "name": "Sodium",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1306799,
+            "url": "https://github.com/HeliosLauncher-IPECTER/Moiseom-Files/raw/refs/heads/main/servers/moiseom-1.21.4/fabricmods/required/sodium-fabric-0.6.13+mc1.21.4.jar",
+            "MD5": "28922a78d1876ee062e3265f10abcc46"
+          }
+        },
+        {
+          "id": "BSL_v10.0.zip",
+          "name": "BSL_v10.0.zip",
+          "type": "File",
+          "artifact": {
+            "size": 1121678,
+            "url": "https://github.com/HeliosLauncher-IPECTER/Moiseom-Files/raw/refs/heads/main/servers/moiseom-1.21.4/files/shaderpacks/BSL_v10.0.zip",
+            "MD5": "a4d53a8d2a97d99e4e9ebc16eae7a39c",
+            "path": "shaderpacks/BSL_v10.0.zip"
+          }
+        },
+        {
+          "id": "ComplementaryUnbound_r5.5.1.zip",
+          "name": "ComplementaryUnbound_r5.5.1.zip",
+          "type": "File",
+          "artifact": {
+            "size": 456332,
+            "url": "https://github.com/HeliosLauncher-IPECTER/Moiseom-Files/raw/refs/heads/main/servers/moiseom-1.21.4/files/shaderpacks/ComplementaryUnbound_r5.5.1.zip",
+            "MD5": "576ef06da170458879f3a03e685d487a",
+            "path": "shaderpacks/ComplementaryUnbound_r5.5.1.zip"
+          }
+        },
+        {
+          "id": "Kappa_v5.3.zip",
+          "name": "Kappa_v5.3.zip",
+          "type": "File",
+          "artifact": {
+            "size": 3872527,
+            "url": "https://github.com/HeliosLauncher-IPECTER/Moiseom-Files/raw/refs/heads/main/servers/moiseom-1.21.4/files/shaderpacks/Kappa_v5.3.zip",
+            "MD5": "287ed12cca78c568864d85b22d4573af",
+            "path": "shaderpacks/Kappa_v5.3.zip"
+          }
+        },
+        {
+          "id": "MakeUp-UltraFast-9.3.zip",
+          "name": "MakeUp-UltraFast-9.3.zip",
+          "type": "File",
+          "artifact": {
+            "size": 377302,
+            "url": "https://github.com/HeliosLauncher-IPECTER/Moiseom-Files/raw/refs/heads/main/servers/moiseom-1.21.4/files/shaderpacks/MakeUp-UltraFast-9.3.zip",
+            "MD5": "c1de2a96435c78f551feaffcfbdacbf0",
+            "path": "shaderpacks/MakeUp-UltraFast-9.3.zip"
+          }
+        },
+        {
+          "id": "projectLUMA - v1.32.zip",
+          "name": "projectLUMA - v1.32.zip",
+          "type": "File",
+          "artifact": {
+            "size": 19692966,
+            "url": "https://github.com/HeliosLauncher-IPECTER/Moiseom-Files/raw/refs/heads/main/servers/moiseom-1.21.4/files/shaderpacks/projectLUMA%20-%20v1.32.zip",
+            "MD5": "3edf0df2dd1e95ca5b0a84f2627f1422",
+            "path": "shaderpacks/projectLUMA - v1.32.zip"
+          }
+        },
+        {
+          "id": "Sildur's Enhanced Default v1.172 Fancy.zip",
+          "name": "Sildur's Enhanced Default v1.172 Fancy.zip",
+          "type": "File",
+          "artifact": {
+            "size": 37053,
+            "url": "https://github.com/HeliosLauncher-IPECTER/Moiseom-Files/raw/refs/heads/main/servers/moiseom-1.21.4/files/shaderpacks/Sildur's%20Enhanced%20Default%20v1.172%20Fancy.zip",
+            "MD5": "b2ec03eff96c91b3d26b265f570e4969",
+            "path": "shaderpacks/Sildur's Enhanced Default v1.172 Fancy.zip"
+          }
+        },
+        {
+          "id": "VanillaPlus_v3.3.zip",
+          "name": "VanillaPlus_v3.3.zip",
+          "type": "File",
+          "artifact": {
+            "size": 445002,
+            "url": "https://github.com/HeliosLauncher-IPECTER/Moiseom-Files/raw/refs/heads/main/servers/moiseom-1.21.4/files/shaderpacks/VanillaPlus_v3.3.zip",
+            "MD5": "8fbafd08ae930ed5f9773736a056c130",
+            "path": "shaderpacks/VanillaPlus_v3.3.zip"
+          }
+        }
+      ]
+    }
+  ]
+}

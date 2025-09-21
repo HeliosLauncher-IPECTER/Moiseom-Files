@@ -1,0 +1,21 @@
+{
+  "$schema": "file:///E:/CustomLauncher/Moiseom-Files/schemas/ServerMetaSchema.schema.json",
+  "meta": {
+    "version": "1.0.0",
+    "name": "모이섬 (Minecraft 1.21.4)",
+    "description": "moiseom Running Minecraft 1.21.4 (Fabric v0.17.2)",
+    "icon": "",
+    "address": "localhost:25565",
+    "discord": {
+      "shortId": "<FILL IN OR REMOVE DISCORD OBJECT>",
+      "largeImageText": "<FILL IN OR REMOVE DISCORD OBJECT>",
+      "largeImageKey": "<FILL IN OR REMOVE DISCORD OBJECT>"
+    },
+    "mainServer": true,
+    "autoconnect": true
+  },
+  "fabric": {
+    "version": "0.17.2"
+  },
+  "untrackedFiles": []
+}
